@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Contenedor exterior: recibe desde Kotlin el hueco de las barras del sistema -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".NotasActivity">
+
+    <!-- Contenedor interior: margen visual de 24dp alrededor de todo el contenido -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvUsuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Notas de voz"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- 1. Nombre de la grabación -->
+        <EditText
+            android:id="@+id/etNombreNota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="Nombre de la nota (ej: Reunión)"
+            android:inputType="text"
+            android:maxLength="40"
+            android:singleLine="true" />
+
+        <!-- Fila 1: Grabar / Detener -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnGrabar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="Grabar" />
+
+            <Button
+                android:id="@+id/btnDetener"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Detener" />
+        </LinearLayout>
+
+        <!-- Fila 2: Reproducir / Borrar grabación -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnReproducir"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="Reproducir" />
+
+            <Button
+                android:id="@+id/btnBorrar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Borrar grabación" />
+        </LinearLayout>
+
+        <!-- Estado actual (grabando, reproduciendo, errores...) -->
+        <TextView
+            android:id="@+id/tvEstado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="Escribe un nombre y pulsa Grabar"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvListaTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Mis notas"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Lista de notas del usuario (ocupa todo el espacio que sobra) -->
+        <ListView
+            android:id="@+id/lvNotas"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/btnCerrarSesion"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Cerrar sesión" />
+    </LinearLayout>
+
+</LinearLayout>
