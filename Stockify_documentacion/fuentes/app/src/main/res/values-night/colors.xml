@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Color de aviso para stock bajo en modo oscuro con contraste AA -->
+    <color name="aviso_stock">#FFB74D</color>
+
+    <!-- Color para entradas de stock en modo oscuro con contraste AA -->
+    <color name="movimiento_entrada">#81C784</color>
+</resources>

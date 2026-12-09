@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Carpeta temporal en caché para guardar las fotos hechas con la cámara -->
+    <cache-path
+        name="camara"
+        path="camara/" />
+</paths>

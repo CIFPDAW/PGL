@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Opciones de moneda para el selector del perfil -->
+    <string-array name="opciones_moneda">
+        <item>Euro (€)</item>
+        <item>Dólar ($)</item>
+        <item>Libra (£)</item>
+    </string-array>
+
+    <!-- Opciones de filtro por estado de stock en productos -->
+    <string-array name="opciones_estado">
+        <item>Todo el stock</item>
+        <item>Stock bajo</item>
+        <item>Agotados</item>
+    </string-array>
+
+    <!-- Opciones de filtro por tipo en el historial de movimientos -->
+    <string-array name="opciones_tipo">
+        <item>Todos los movimientos</item>
+        <item>Entradas</item>
+        <item>Salidas</item>
+        <item>Ajustes</item>
+    </string-array>
+</resources>
